@@ -1,20 +1,20 @@
 {
-  "name": "negspacy",
-  "package": "negspacy",
-  "version": "1.0.0",
-  "title": "مكتبة negspacy — مكتبة negspacy للغة APL للغة APL",
-  "description": "مكتبة negspacy للغة APL. كلمات عربية للغة APL تلف حزمة negspacy.",
-  "entry": "negspacy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "negspacy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "negspacy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-negspacy"
+ "name": "negspacy",
+ "package": "negspacy",
+ "version": "1.0.0",
+ "title": "مكتبة negspacy للغة APL",
+ "description": "مكتبة negspacy للغة APL. كلمات عربية للغة APL تلف حزمة negspacy.",
+ "entry": "negspacy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "negspacy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "negspacy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-negspacy"
 }
