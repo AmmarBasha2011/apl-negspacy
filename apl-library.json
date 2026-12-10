@@ -3,7 +3,7 @@
  "package": "negspacy",
  "version": "1.0.0",
  "title": "مكتبة negspacy للغة APL",
- "description": "مكتبة negspacy للغة APL. كلمات عربية للغة APL تلف حزمة negspacy.",
+ "description": "نفي المفاهيم في النصوص داخل spaCy بأسماء عربية: مكوّن Negex ومجموعات المصطلحات.",
  "entry": "negspacy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
